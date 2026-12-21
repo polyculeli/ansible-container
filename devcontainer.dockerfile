@@ -1,4 +1,4 @@
-FROM docker.io/debian:13@sha256:34cd9e9fd437c0a095ec39cb2e73422c9f30821b0d0848ed74fd0d43bae4d958
+FROM docker.io/debian:13@sha256:db311a288aef4e4e0a3c2c1de9a948150774c7a16ac449fc117c899faff8902c
 
 ARG USERNAME=devcontainer
 ARG USER_UID=1000
